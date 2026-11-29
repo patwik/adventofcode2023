@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_day1_calibration",
+  "source_file": "Day1.sas",
+  "source_blob_sha": "5808d389f98578a9b1fe3078ef31c8c39c47e57b",
+  "source_commit": "95a2f8b3e51f39d2782fe7c427550f37cebcf1c8",
+  "notes": "Runs the script's own example input; the infile path to h:\\ is replaced by a temp fileref fed from the script's datalines (autoexec.sas) or the commented example infile is enabled; analysis steps unchanged."
+}

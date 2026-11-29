@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T07:41:24.410436Z",
+  "_captured_run_id": "r_2b6c0bcc4f3c42bb84b89d6789e879dd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.KALLE",
+    "Total1=.",
+    "NOTE: The data set WORK.KALLE has 1 observations and 23 variables.",
+    "Total2=71503"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

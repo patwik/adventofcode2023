@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_day7_camel_cards",
+  "source_file": "Day7.sas",
+  "source_blob_sha": "8e3352687e752263f7280d628dfd0b2d0f59e4f4",
+  "source_commit": "95a2f8b3e51f39d2782fe7c427550f37cebcf1c8",
+  "notes": "Runs the script's own example input; the infile path to h:\\ is replaced by a temp fileref fed from the script's datalines (autoexec.sas) or the commented example infile is enabled; analysis steps unchanged."
+}

@@ -1,0 +1,25 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* example puzzle input for day 4, copied from the script's own datalines block */
+5          filename aoc temp;
+NOTE: Fileref AOC assigned to temp file.
+6          data _null_;
+7            file aoc;
+8            input;
+9            put _infile_;
+10         datalines;
+17         ;
+18
+NOTE: DATA _null_
+
+NOTE: Writing to fileref aoc (/tmp/work/r_2a77682716dd4dec8cbdba84b33cb4d3/work/d4d3e1d8-1dc8-4643-b5be-bffbcb045307/jenner_temp_AOC_e6945c58ce204725b5d168733f93e6d8.tmp)
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+19         options nosource nonotes;
+Total1:       13
+Total2: 30

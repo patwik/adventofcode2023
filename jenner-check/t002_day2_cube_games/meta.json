@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_day2_cube_games",
+  "source_file": "Day2.sas",
+  "source_blob_sha": "188d73a7b245b3ab4d24149f563e9738bf3e4ef8",
+  "source_commit": "95a2f8b3e51f39d2782fe7c427550f37cebcf1c8",
+  "notes": "Runs the script's own example input; the infile path to h:\\ is replaced by a temp fileref fed from the script's datalines (autoexec.sas) or the commented example infile is enabled; analysis steps unchanged."
+}
