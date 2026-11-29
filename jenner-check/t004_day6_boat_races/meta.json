@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_day6_boat_races",
+  "source_file": "Day6.sas",
+  "source_blob_sha": "c1acc2e5006ddc6bd22069cb3089cde6e58ab14a",
+  "source_commit": "95a2f8b3e51f39d2782fe7c427550f37cebcf1c8",
+  "notes": "Runs the script's own example input; the infile path to h:\\ is replaced by a temp fileref fed from the script's datalines (autoexec.sas) or the commented example infile is enabled; analysis steps unchanged."
+}

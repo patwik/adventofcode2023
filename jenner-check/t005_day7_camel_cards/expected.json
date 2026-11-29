@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T07:41:27.908481Z",
+  "_captured_run_id": "r_52bca4f6a21f4e31ac3a5489c7351def",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.HAND",
+    "NOTE: The data set WORK.HAND has 5 observations and 7 variables.",
+    "NOTE: PROC SORT data=WORK.HAND",
+    "NOTE: PROC SORT statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,75 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          options source notes;
+5          data kalle;
+6            infile datalines truncover dlm=' '; *--- Test with the example ---*;
+7            *infile 'h:\adventofcode2023\day6.txt' end=last truncover;
+8            array T[4];
+9            array D[4];
+10           array Tpmin[4];
+11           array Tpmax[4];
+12           array Antal[4];
+13           input dummy $ T1-T4;
+14           input dummy $ D1-D4;
+15           do i=1 to 4;
+16             Tpmin[i]=int((T[i]/2)-sqrt(((T[i]/2)**2)-D[i]));
+17             Tpmax[i]=int((T[i]/2)+sqrt(((T[i]/2)**2)-D[i]));
+18             if (T[i]-Tpmin[i])*Tpmin[i]=D[i] then Tpmin[i]=Tpmin[i]+1;
+19
+20             Antal[i]=Tpmax[i]-Tpmin[i];
+21             put T[i]= D[i]= Tpmax[i]= Tpmin[i]= Antal[i]=;
+22           end;
+23           Total1=Antal[1]*Antal[2]*Antal[3]*Antal[4];
+24           put Total1=;
+25
+26         datalines;
+29         ;
+NOTE: DATA WORK.KALLE
+
+NOTE: Processing inline DATALINES (2 lines)
+T1=7 D1=9 Tpmax1=5 Tpmin1=1 Antal1=4
+T2=15 D2=40 Tpmax2=11 Tpmin2=3 Antal2=8
+T3=30 D3=200 Tpmax3=20 Tpmin3=11 Antal3=9
+T4=. D4=. Tpmax4=. Tpmin4=. Antal4=.
+Total1=.
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      1 at 16:23   1 at 16:26   1 at 16:38   1 at 16:41   1 at 16:45   1 at 17:23   1 at 17:26   1 at 17:38   1 at 17:41   1 at 17:45   1 at 18:13   1 at 18:23   1 at 18:60   1 at 20:22   1 at 23:36
+
+NOTE: The data set WORK.KALLE has 1 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+30         *-246906-;
+31
+32
+33         data kalle;
+34           infile datalines truncover dlm=':'; *--- Test with the example ---*;
+35           *infile 'h:\adventofcode2023\day6.txt' dlm=':' end=last truncover;
+36           length T D $ 200;
+37           format Tc Dc 32.;
+38           input dummy $ T $;
+39           input dummy $ D $;
+40           Tc=input(compress(T),32.);
+41           Dc=input(compress(D),32.);
+42           Tpmin=int((Tc/2)-sqrt(((Tc/2)**2)-Dc));
+43           Tpmax=int((Tc/2)+sqrt(((Tc/2)**2)-Dc));
+44           if (Tc-Tpmin)*Tpmin=Dc then Tpmin=Tpmin+1;
+45           Total2=Tpmax-Tpmin;
+46           put Total2=;
+47
+48         datalines;
+51         ;
+52
+NOTE: DATA WORK.KALLE
+
+NOTE: Processing inline DATALINES (2 lines)
+Total2=71503
+
+NOTE: The data set WORK.KALLE has 1 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+53         *-- 56706216 --to high --;
